@@ -1,0 +1,42 @@
+✔ setRejectTo sets one reject route with onFailure=reject and clears back to fail (8.657768ms)
+✔ the preview build node has no failure outlet (2.634016ms)
+✔ connect refuses duplicates and cycles; reject routes stay out of edges (2.421592ms)
+✔ removeNode drops its edges and reject routes pointing at it, and undo restores them (3.148674ms)
+✔ duplicateNode copies config without edges or reject route (2.616036ms)
+✔ read-only workflows reject graph edits (2.295315ms)
+✔ a viewer of the current project can read a LOOP but cannot edit or save it (2.86425ms)
+✔ flowHistory caps at 50, merges bursts by key and resets per workflow (3.641402ms)
+✔ toWorld converts client points through pan and zoom (2.156948ms)
+✔ the LOOP switcher groups own, shared and generic workflows and keeps an unsaved draft (1.893543ms)
+✔ the node library search filters roles and built-in items and shows an empty state (56.563098ms)
+✔ the LOOP switcher query filters by name or id and reports no match (2.570547ms)
+✔ flowHistory.current changes on every later edit so a stale toast undo is refused (2.511479ms)
+✔ crowded legacy rows are widened so nodes stop overlapping; normal layouts stay put (2.325543ms)
+✔ arrangeWorkflowNodes is idempotent and arrangeBeforeCommit organizes messy layouts without recording no-ops (2.386782ms)
+✔ Any() routes collapse into one ANY entry (6.724276ms)
+✔ static segments win over params, params over wildcards (0.479017ms)
+✔ coverage counts each route once and lists the uncovered ones (1.830655ms)
+✔ arguments require routes and at least one log (0.407071ms)
+✔ execution metrics retain four cards and the reported token total (17.728637ms)
+Test credentials: nothing configured, skipped.
+Test credentials: nothing configured, skipped.
+Test credentials: nothing configured, skipped.
+Test credentials: saved 6 model key(s) for e2e-models.
+Test credentials: saved GitHub token for e2e-models.
+Test credentials: saved 2 model key(s) for e2e-codebuddy-cn.
+Test credentials: saved GitHub token for e2e-git.
+Test credentials: saved GitHub token for e2e-git.
+✔ skips credential setup without a file or any nonblank credential (5.022917ms)
+✔ updates each test account with its own model keys, CodeBuddy edition, and Git token (81.985337ms)
+✔ imports a GitHub-only token and replaces an existing credential by ID (3.934054ms)
+✔ rejects unreadable, invalid and duplicate input before making requests (3.032384ms)
+✔ a failed login blocks every save and reports only the HTTP status (1.440186ms)
+✔ versionAtLeast compares dotted numeric versions, not strings (0.942766ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 263.286666

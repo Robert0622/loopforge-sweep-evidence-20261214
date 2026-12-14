@@ -1,0 +1,27 @@
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 402.764008
+
+✖ failing tests:
+
+test at unit/flow-designer.test.mjs:226:1
+✖ the node library search filters roles and built-in items and shows an empty state (3.531713ms)
+  flow-palette.js:76
+      const nodes=q?agentReferenceNodes():new Map();
+                  ^
+  
+  ReferenceError: agentReferenceNodes is not defined
+      at Object.render (flow-palette.js:76:17)
+      at evalmachine.<anonymous>:1:13
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (file:///var/lib/open-projects-node/workspaces/thr_95bff7e05a14/src/lf/e2e/unit/flow-designer.test.mjs:67:26)
+      at TestContext.<anonymous> (file:///var/lib/open-projects-node/workspaces/thr_95bff7e05a14/src/lf/e2e/unit/flow-designer.test.mjs:242:3)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1047:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+      at Test.postRun (node:internal/test_runner/test:1173:19)
+
+[exited with code 0]
